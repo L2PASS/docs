@@ -61,7 +61,7 @@
                   {
                     "group": "Cross-chain Swap",
                     "icon": "bridge",
-                    "tag": "0% ON STABLES",
+                    "tag": "0% FEE",
                     "expanded": true,
                     "pages": [
                       "products/swap/overview",
@@ -142,7 +142,7 @@
                   {
                     "group": "Кросс-чейн свап",
                     "icon": "bridge",
-                    "tag": "0% НА СТЕЙБЛЫ",
+                    "tag": "0% КОМИССИЯ",
                     "expanded": true,
                     "pages": [
                       "ru/products/swap/overview",
@@ -236,7 +236,7 @@
                   {
                     "group": "跨链兑换",
                     "icon": "bridge",
-                    "tag": "稳定币 0% 手续费",
+                    "tag": "0% 手续费",
                     "expanded": true,
                     "pages": [
                       "zh/products/swap/overview",
@@ -330,7 +330,7 @@
                   {
                     "group": "Swap entre redes",
                     "icon": "bridge",
-                    "tag": "0% EN STABLES",
+                    "tag": "0% COMISIÓN",
                     "expanded": true,
                     "pages": [
                       "es/products/swap/overview",
@@ -424,7 +424,7 @@
                   {
                     "group": "Swap entre redes",
                     "icon": "bridge",
-                    "tag": "0% EM STABLES",
+                    "tag": "0% TAXA",
                     "expanded": true,
                     "pages": [
                       "pt-br/products/swap/overview",
@@ -518,7 +518,7 @@
                   {
                     "group": "Zincirler arası takas",
                     "icon": "bridge",
-                    "tag": "STABLE'LARDA %0",
+                    "tag": "%0 ÜCRET",
                     "expanded": true,
                     "pages": [
                       "tr/products/swap/overview",
@@ -612,7 +612,7 @@
                   {
                     "group": "Hoán đổi xuyên chuỗi",
                     "icon": "bridge",
-                    "tag": "0% CHO STABLECOIN",
+                    "tag": "PHÍ 0%",
                     "expanded": true,
                     "pages": [
                       "vi/products/swap/overview",
@@ -706,7 +706,7 @@
                   {
                     "group": "크로스체인 스왑",
                     "icon": "bridge",
-                    "tag": "스테이블코인 0%",
+                    "tag": "수수료 0%",
                     "expanded": true,
                     "pages": [
                       "ko/products/swap/overview",

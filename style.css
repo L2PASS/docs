@@ -1,0 +1,18 @@
+/* Green pill for the "0% FEE" tag in the sidebar */
+.nav-tag-pill {
+  background-color: #26A17B !important;
+  border-color: #26A17B !important;
+}
+.nav-tag-pill .nav-tag-pill-text,
+.nav-tag-pill-text {
+  color: #FFFFFF !important;
+  font-weight: 600;
+}
+.dark .nav-tag-pill {
+  background-color: #A5FFBE !important;
+  border-color: #A5FFBE !important;
+}
+.dark .nav-tag-pill .nav-tag-pill-text,
+.dark .nav-tag-pill-text {
+  color: #0B1F14 !important;
+}
